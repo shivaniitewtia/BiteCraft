@@ -1,0 +1,10 @@
+{
+  "name": "quickbite-root",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "concurrently -n BACKEND,FRONTEND,ADMIN -c yellow,blue,green \"cd Backend && npm run server\" \"cd Frontend && npm run dev\" \"cd Admin && npm run dev\""
+  },
+  "dependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
